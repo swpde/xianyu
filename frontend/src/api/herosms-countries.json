@@ -1,0 +1,972 @@
+[
+  {
+    "id": 1,
+    "chn": "乌克兰",
+    "eng": "Ukraine"
+  },
+  {
+    "id": 2,
+    "chn": "哈萨克斯坦",
+    "eng": "Kazakhstan"
+  },
+  {
+    "id": 3,
+    "chn": "中国",
+    "eng": "China"
+  },
+  {
+    "id": 4,
+    "chn": "菲律宾",
+    "eng": "Philippines"
+  },
+  {
+    "id": 5,
+    "chn": "缅甸",
+    "eng": "Myanmar"
+  },
+  {
+    "id": 6,
+    "chn": "印度尼西亚",
+    "eng": "Indonesia"
+  },
+  {
+    "id": 7,
+    "chn": "马来西亚",
+    "eng": "Malaysia"
+  },
+  {
+    "id": 8,
+    "chn": "肯尼亚",
+    "eng": "Kenya"
+  },
+  {
+    "id": 9,
+    "chn": "坦桑尼亚",
+    "eng": "Tanzania"
+  },
+  {
+    "id": 10,
+    "chn": "越南",
+    "eng": "Vietnam"
+  },
+  {
+    "id": 11,
+    "chn": "吉尔吉斯斯坦",
+    "eng": "Kyrgyzstan"
+  },
+  {
+    "id": 13,
+    "chn": "以色列",
+    "eng": "Israel"
+  },
+  {
+    "id": 14,
+    "chn": "香港",
+    "eng": "Hong Kong"
+  },
+  {
+    "id": 15,
+    "chn": "波兰",
+    "eng": "Poland"
+  },
+  {
+    "id": 16,
+    "chn": "英格兰",
+    "eng": "United Kingdom"
+  },
+  {
+    "id": 17,
+    "chn": "马达加斯加",
+    "eng": "Madagascar"
+  },
+  {
+    "id": 18,
+    "chn": "刚果",
+    "eng": "DR Congo"
+  },
+  {
+    "id": 19,
+    "chn": "尼日利亚",
+    "eng": "Nigeria"
+  },
+  {
+    "id": 20,
+    "chn": "澳门",
+    "eng": "Macao"
+  },
+  {
+    "id": 21,
+    "chn": "埃及",
+    "eng": "Egypt"
+  },
+  {
+    "id": 22,
+    "chn": "印度",
+    "eng": "India"
+  },
+  {
+    "id": 23,
+    "chn": "爱尔兰",
+    "eng": "Ireland"
+  },
+  {
+    "id": 24,
+    "chn": "柬埔寨",
+    "eng": "Cambodia"
+  },
+  {
+    "id": 25,
+    "chn": "老挝",
+    "eng": "Laos"
+  },
+  {
+    "id": 26,
+    "chn": "海地",
+    "eng": "Haiti"
+  },
+  {
+    "id": 27,
+    "chn": "象牙海岸",
+    "eng": "Ivory Coast"
+  },
+  {
+    "id": 28,
+    "chn": "冈比亚",
+    "eng": "Gambia"
+  },
+  {
+    "id": 29,
+    "chn": "塞尔维亚",
+    "eng": "Serbia"
+  },
+  {
+    "id": 30,
+    "chn": "也门",
+    "eng": "Yemen"
+  },
+  {
+    "id": 31,
+    "chn": "南非",
+    "eng": "South Africa"
+  },
+  {
+    "id": 32,
+    "chn": "罗马尼亚",
+    "eng": "Romania"
+  },
+  {
+    "id": 33,
+    "chn": "哥伦比亚",
+    "eng": "Colombia"
+  },
+  {
+    "id": 34,
+    "chn": "爱沙尼亚",
+    "eng": "Estonia"
+  },
+  {
+    "id": 35,
+    "chn": "阿塞拜疆",
+    "eng": "Azerbaijan"
+  },
+  {
+    "id": 36,
+    "chn": "加拿大",
+    "eng": "Canada"
+  },
+  {
+    "id": 37,
+    "chn": "摩洛哥",
+    "eng": "Morocco"
+  },
+  {
+    "id": 38,
+    "chn": "加纳",
+    "eng": "Ghana"
+  },
+  {
+    "id": 39,
+    "chn": "阿根廷",
+    "eng": "Argentina"
+  },
+  {
+    "id": 40,
+    "chn": "乌兹别克斯坦",
+    "eng": "Uzbekistan"
+  },
+  {
+    "id": 41,
+    "chn": "喀麦隆",
+    "eng": "Cameroon"
+  },
+  {
+    "id": 42,
+    "chn": "乍得",
+    "eng": "Chad"
+  },
+  {
+    "id": 43,
+    "chn": "德国",
+    "eng": "Germany"
+  },
+  {
+    "id": 44,
+    "chn": "立陶宛",
+    "eng": "Lithuania"
+  },
+  {
+    "id": 45,
+    "chn": "克罗地亚",
+    "eng": "Croatia"
+  },
+  {
+    "id": 46,
+    "chn": "瑞典",
+    "eng": "Sweden"
+  },
+  {
+    "id": 47,
+    "chn": "伊拉克",
+    "eng": "Iraq"
+  },
+  {
+    "id": 48,
+    "chn": "荷兰",
+    "eng": "Netherlands"
+  },
+  {
+    "id": 49,
+    "chn": "拉脱维亚",
+    "eng": "Latvia"
+  },
+  {
+    "id": 50,
+    "chn": "奥地利",
+    "eng": "Austria"
+  },
+  {
+    "id": 51,
+    "chn": "白俄罗斯",
+    "eng": "Belarus"
+  },
+  {
+    "id": 52,
+    "chn": "泰国",
+    "eng": "Thailand"
+  },
+  {
+    "id": 53,
+    "chn": "沙特阿拉伯",
+    "eng": "Saudi Arabia"
+  },
+  {
+    "id": 54,
+    "chn": "墨西哥",
+    "eng": "Mexico"
+  },
+  {
+    "id": 55,
+    "chn": "台湾",
+    "eng": "Taiwan"
+  },
+  {
+    "id": 56,
+    "chn": "西班牙",
+    "eng": "Spain"
+  },
+  {
+    "id": 57,
+    "chn": "伊朗",
+    "eng": "Iran"
+  },
+  {
+    "id": 58,
+    "chn": "阿尔及利亚",
+    "eng": "Algeria"
+  },
+  {
+    "id": 59,
+    "chn": "斯洛文尼亚",
+    "eng": "Slovenia"
+  },
+  {
+    "id": 60,
+    "chn": "孟加拉国",
+    "eng": "Bangladesh"
+  },
+  {
+    "id": 61,
+    "chn": "塞内加尔",
+    "eng": "Senegal"
+  },
+  {
+    "id": 62,
+    "chn": "土耳其",
+    "eng": "Turkey"
+  },
+  {
+    "id": 63,
+    "chn": "捷克共和国",
+    "eng": "Czech"
+  },
+  {
+    "id": 64,
+    "chn": "斯里兰卡",
+    "eng": "Sri Lanka"
+  },
+  {
+    "id": 65,
+    "chn": "秘鲁",
+    "eng": "Peru"
+  },
+  {
+    "id": 66,
+    "chn": "巴基斯坦",
+    "eng": "Pakistan"
+  },
+  {
+    "id": 67,
+    "chn": "新西兰",
+    "eng": "New Zealand"
+  },
+  {
+    "id": 68,
+    "chn": "几内亚",
+    "eng": "Guinea"
+  },
+  {
+    "id": 69,
+    "chn": "马里",
+    "eng": "Mali"
+  },
+  {
+    "id": 70,
+    "chn": "委内瑞拉",
+    "eng": "Venezuela"
+  },
+  {
+    "id": 71,
+    "chn": "埃塞俄比亚",
+    "eng": "Ethiopia"
+  },
+  {
+    "id": 72,
+    "chn": "蒙古",
+    "eng": "Mongolia"
+  },
+  {
+    "id": 73,
+    "chn": "巴西",
+    "eng": "Brazil"
+  },
+  {
+    "id": 74,
+    "chn": "阿富汗",
+    "eng": "Afghanistan"
+  },
+  {
+    "id": 75,
+    "chn": "乌干达",
+    "eng": "Uganda"
+  },
+  {
+    "id": 76,
+    "chn": "安哥拉",
+    "eng": "Angola"
+  },
+  {
+    "id": 77,
+    "chn": "塞浦路斯",
+    "eng": "Cyprus"
+  },
+  {
+    "id": 78,
+    "chn": "法國",
+    "eng": "France"
+  },
+  {
+    "id": 79,
+    "chn": "巴布亞��幾內亞",
+    "eng": "Papua"
+  },
+  {
+    "id": 80,
+    "chn": "莫桑比克",
+    "eng": "Mozambique"
+  },
+  {
+    "id": 81,
+    "chn": "尼泊爾",
+    "eng": "Nepal"
+  },
+  {
+    "id": 82,
+    "chn": "比利時",
+    "eng": "Belgium"
+  },
+  {
+    "id": 83,
+    "chn": "保加利亞",
+    "eng": "Bulgaria"
+  },
+  {
+    "id": 84,
+    "chn": "匈牙利",
+    "eng": "Hungary"
+  },
+  {
+    "id": 85,
+    "chn": "摩爾多瓦",
+    "eng": "Moldova"
+  },
+  {
+    "id": 86,
+    "chn": "義大利",
+    "eng": "Italy"
+  },
+  {
+    "id": 87,
+    "chn": "巴拉圭",
+    "eng": "Paraguay"
+  },
+  {
+    "id": 88,
+    "chn": "洪都拉斯",
+    "eng": "Honduras"
+  },
+  {
+    "id": 89,
+    "chn": "突尼斯",
+    "eng": "Tunisia"
+  },
+  {
+    "id": 90,
+    "chn": "尼加拉瓜",
+    "eng": "Nicaragua"
+  },
+  {
+    "id": 91,
+    "chn": "東帝汶",
+    "eng": "Timor-Leste"
+  },
+  {
+    "id": 92,
+    "chn": "玻利維亞",
+    "eng": "Bolivia"
+  },
+  {
+    "id": 93,
+    "chn": "哥斯達黎加",
+    "eng": "Costa Rica"
+  },
+  {
+    "id": 94,
+    "chn": "危地馬拉",
+    "eng": "Guatemala"
+  },
+  {
+    "id": 95,
+    "chn": "阿拉伯聯合酋長國",
+    "eng": "UAE"
+  },
+  {
+    "id": 96,
+    "chn": "津巴布韋",
+    "eng": "Zimbabwe"
+  },
+  {
+    "id": 97,
+    "chn": "波多黎各",
+    "eng": "Puerto Rico"
+  },
+  {
+    "id": 98,
+    "chn": "蘇丹蘇丹",
+    "eng": "Sudan"
+  },
+  {
+    "id": 99,
+    "chn": "多哥",
+    "eng": "Togo"
+  },
+  {
+    "id": 100,
+    "chn": "科威特",
+    "eng": "Kuwait"
+  },
+  {
+    "id": 101,
+    "chn": "薩爾瓦多",
+    "eng": "Salvador"
+  },
+  {
+    "id": 102,
+    "chn": "利比亞",
+    "eng": "Libya"
+  },
+  {
+    "id": 103,
+    "chn": "牙買加",
+    "eng": "Jamaica"
+  },
+  {
+    "id": 104,
+    "chn": "特立尼達和多巴哥",
+    "eng": "Trinidad and Tobago"
+  },
+  {
+    "id": 105,
+    "chn": "厄瓜多爾",
+    "eng": "Ecuador"
+  },
+  {
+    "id": 106,
+    "chn": "斯威士蘭",
+    "eng": "Swaziland"
+  },
+  {
+    "id": 107,
+    "chn": "阿曼",
+    "eng": "Oman"
+  },
+  {
+    "id": 108,
+    "chn": "波斯尼亞和黑塞哥維那",
+    "eng": "Bosnia"
+  },
+  {
+    "id": 109,
+    "chn": "多明尼加共和國",
+    "eng": "Dominican Republic"
+  },
+  {
+    "id": 110,
+    "chn": "敘利亞",
+    "eng": "Syria"
+  },
+  {
+    "id": 111,
+    "chn": "卡塔爾",
+    "eng": "Qatar"
+  },
+  {
+    "id": 112,
+    "chn": "巴拿馬",
+    "eng": "Panama"
+  },
+  {
+    "id": 113,
+    "chn": "古巴",
+    "eng": "Cuba"
+  },
+  {
+    "id": 114,
+    "chn": "毛里塔尼亞",
+    "eng": "Mauritania"
+  },
+  {
+    "id": 115,
+    "chn": "塞拉利昂",
+    "eng": "Sierra Leone"
+  },
+  {
+    "id": 116,
+    "chn": "約旦",
+    "eng": "Jordan"
+  },
+  {
+    "id": 117,
+    "chn": "葡萄牙",
+    "eng": "Portugal"
+  },
+  {
+    "id": 118,
+    "chn": "巴巴多斯",
+    "eng": "Barbados"
+  },
+  {
+    "id": 119,
+    "chn": "布隆迪",
+    "eng": "Burundi"
+  },
+  {
+    "id": 120,
+    "chn": "貝寧",
+    "eng": "Benin"
+  },
+  {
+    "id": 121,
+    "chn": "文萊",
+    "eng": "Brunei"
+  },
+  {
+    "id": 122,
+    "chn": "巴哈馬",
+    "eng": "Bahamas"
+  },
+  {
+    "id": 123,
+    "chn": "博茨瓦納",
+    "eng": "Botswana"
+  },
+  {
+    "id": 124,
+    "chn": "伯利茲",
+    "eng": "Belize"
+  },
+  {
+    "id": 125,
+    "chn": "中非共和國",
+    "eng": "Central African Republic"
+  },
+  {
+    "id": 126,
+    "chn": "多米尼加",
+    "eng": "Dominica"
+  },
+  {
+    "id": 127,
+    "chn": "格林納達",
+    "eng": "Grenada"
+  },
+  {
+    "id": 128,
+    "chn": "佐治亞州",
+    "eng": "Georgia"
+  },
+  {
+    "id": 129,
+    "chn": "希臘",
+    "eng": "Greece"
+  },
+  {
+    "id": 130,
+    "chn": "幾內亞比紹",
+    "eng": "Guinea-Bissau"
+  },
+  {
+    "id": 131,
+    "chn": "圭亞那",
+    "eng": "Guyana"
+  },
+  {
+    "id": 132,
+    "chn": "冰島",
+    "eng": "Iceland"
+  },
+  {
+    "id": 133,
+    "chn": "科摩羅",
+    "eng": "Comoros"
+  },
+  {
+    "id": 134,
+    "chn": "聖基茨和尼維斯",
+    "eng": "Saint Kitts and Nevis"
+  },
+  {
+    "id": 135,
+    "chn": "利比里亞",
+    "eng": "Liberia"
+  },
+  {
+    "id": 136,
+    "chn": "萊索托",
+    "eng": "Lesotho"
+  },
+  {
+    "id": 137,
+    "chn": "馬拉維",
+    "eng": "Malawi"
+  },
+  {
+    "id": 138,
+    "chn": "納米比亞",
+    "eng": "Namibia"
+  },
+  {
+    "id": 139,
+    "chn": "尼日爾",
+    "eng": "Niger"
+  },
+  {
+    "id": 140,
+    "chn": "盧旺達",
+    "eng": "Rwanda"
+  },
+  {
+    "id": 141,
+    "chn": "斯洛伐克",
+    "eng": "Slovakia"
+  },
+  {
+    "id": 142,
+    "chn": "蘇里南",
+    "eng": "Suriname"
+  },
+  {
+    "id": 143,
+    "chn": "塔吉克斯坦",
+    "eng": "Tajikistan"
+  },
+  {
+    "id": 144,
+    "chn": "摩納哥",
+    "eng": "Monaco"
+  },
+  {
+    "id": 145,
+    "chn": "巴林",
+    "eng": "Bahrain"
+  },
+  {
+    "id": 146,
+    "chn": "團圓",
+    "eng": "Reunion"
+  },
+  {
+    "id": 147,
+    "chn": "贊比亞",
+    "eng": "Zambia"
+  },
+  {
+    "id": 148,
+    "chn": "亞美尼亞",
+    "eng": "Armenia"
+  },
+  {
+    "id": 149,
+    "chn": "索馬里",
+    "eng": "Somalia"
+  },
+  {
+    "id": 150,
+    "chn": "剛果",
+    "eng": "Congo"
+  },
+  {
+    "id": 151,
+    "chn": "智利",
+    "eng": "Chile"
+  },
+  {
+    "id": 152,
+    "chn": "布基納法索",
+    "eng": "Burkina Faso"
+  },
+  {
+    "id": 153,
+    "chn": "黎巴嫩",
+    "eng": "Lebanon"
+  },
+  {
+    "id": 154,
+    "chn": "加蓬",
+    "eng": "Gabon"
+  },
+  {
+    "id": 155,
+    "chn": "阿爾巴尼亞",
+    "eng": "Albania"
+  },
+  {
+    "id": 156,
+    "chn": "烏拉圭",
+    "eng": "Uruguay"
+  },
+  {
+    "id": 157,
+    "chn": "毛里求斯",
+    "eng": "Mauritius"
+  },
+  {
+    "id": 158,
+    "chn": "丁烷",
+    "eng": "Bhutan"
+  },
+  {
+    "id": 159,
+    "chn": "马尔代夫",
+    "eng": "Maldives"
+  },
+  {
+    "id": 160,
+    "chn": "瓜德罗普岛",
+    "eng": "Guadeloupe"
+  },
+  {
+    "id": 161,
+    "chn": "土库曼斯坦",
+    "eng": "Turkmenistan"
+  },
+  {
+    "id": 162,
+    "chn": "法属圭亚那",
+    "eng": "French Guiana"
+  },
+  {
+    "id": 163,
+    "chn": "芬兰",
+    "eng": "Finland"
+  },
+  {
+    "id": 164,
+    "chn": "圣卢西亚",
+    "eng": "Saint Lucia"
+  },
+  {
+    "id": 165,
+    "chn": "卢森堡",
+    "eng": "Luxembourg"
+  },
+  {
+    "id": 166,
+    "chn": "圣文森特和格林纳丁斯",
+    "eng": "Saint Vincent and the Grenadines"
+  },
+  {
+    "id": 167,
+    "chn": "赤道几内亚",
+    "eng": "Equatorial Guinea"
+  },
+  {
+    "id": 168,
+    "chn": "吉布地",
+    "eng": "Djibouti"
+  },
+  {
+    "id": 169,
+    "chn": "安提瓜和巴布达",
+    "eng": "Antigua and Barbuda"
+  },
+  {
+    "id": 170,
+    "chn": "开曼群岛",
+    "eng": "Cayman Islands"
+  },
+  {
+    "id": 171,
+    "chn": "黑山共和国",
+    "eng": "Montenegro"
+  },
+  {
+    "id": 172,
+    "chn": "丹麥",
+    "eng": "Denmark"
+  },
+  {
+    "id": 173,
+    "chn": "瑞士",
+    "eng": "Switzerland"
+  },
+  {
+    "id": 174,
+    "chn": "挪威",
+    "eng": "Norway"
+  },
+  {
+    "id": 175,
+    "chn": "澳大利亞",
+    "eng": "Australia"
+  },
+  {
+    "id": 176,
+    "chn": "厄立特里亞",
+    "eng": "Eritrea"
+  },
+  {
+    "id": 177,
+    "chn": "南蘇丹",
+    "eng": "South Sudan"
+  },
+  {
+    "id": 178,
+    "chn": "聖多美和普林西比",
+    "eng": "Sao Tome and Principe"
+  },
+  {
+    "id": 179,
+    "chn": "阿魯巴島",
+    "eng": "Aruba"
+  },
+  {
+    "id": 180,
+    "chn": "蒙特塞拉特",
+    "eng": "Montserrat"
+  },
+  {
+    "id": 181,
+    "chn": "安圭拉島",
+    "eng": "Anguilla"
+  },
+  {
+    "id": 182,
+    "chn": "日本",
+    "eng": "Japan"
+  },
+  {
+    "id": 183,
+    "chn": "北馬其頓",
+    "eng": "North Macedonia"
+  },
+  {
+    "id": 184,
+    "chn": "塞舌爾共和國",
+    "eng": "Seychelles"
+  },
+  {
+    "id": 185,
+    "chn": "新喀裡多尼亞",
+    "eng": "New Caledonia"
+  },
+  {
+    "id": 186,
+    "chn": "佛得角",
+    "eng": "Cape Verde"
+  },
+  {
+    "id": 187,
+    "chn": "美国（物理)",
+    "eng": "USA"
+  },
+  {
+    "id": 188,
+    "chn": "巴勒斯坦",
+    "eng": "Palestine"
+  },
+  {
+    "id": 189,
+    "chn": "斐濟",
+    "eng": "Fiji"
+  },
+  {
+    "id": 196,
+    "chn": "新加坡共和国",
+    "eng": "Singapore"
+  },
+  {
+    "id": 198,
+    "chn": "萨摩亚",
+    "eng": "Samoa"
+  },
+  {
+    "id": 199,
+    "chn": "马耳他",
+    "eng": "Malta"
+  },
+  {
+    "id": 201,
+    "chn": "直布罗陀",
+    "eng": "Gibraltar"
+  },
+  {
+    "id": 203,
+    "chn": "科索沃",
+    "eng": "Kosovo"
+  },
+  {
+    "id": 204,
+    "chn": "纽埃",
+    "eng": "Niue"
+  }
+]

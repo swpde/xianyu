@@ -1,0 +1,198 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+enum ActivationCodeStatus {
+  active
+  disabled
+  expired
+  locked
+}
+
+enum PhoneOrderStatus {
+  waiting_sms
+  received
+  expired
+  cancelled
+  failed
+}
+
+enum SmsProviderMode {
+  polling
+  webhook
+}
+
+enum LogStatus {
+  success
+  failed
+  blocked
+}
+
+enum AdminRole {
+  super_admin
+  operator
+  auditor
+}
+
+model AdminUser {
+  id           String              @id @default(cuid())
+  username     String              @unique
+  passwordHash String              @map("password_hash")
+  role         AdminRole           @default(operator)
+  failedLogins Int                 @default(0) @map("failed_logins")
+  lockedUntil  DateTime?           @map("locked_until")
+  createdAt    DateTime            @default(now()) @map("created_at")
+  updatedAt    DateTime            @updatedAt @map("updated_at")
+  operations   AdminOperationLog[]
+
+  @@map("admin_users")
+}
+
+model AccessLink {
+  id              String           @id @default(cuid())
+  slug            String           @unique
+  name            String
+  status          String           @default("active")
+  createdAt       DateTime         @default(now()) @map("created_at")
+  updatedAt       DateTime         @updatedAt @map("updated_at")
+  activationCodes ActivationCode[]
+
+  @@map("access_links")
+}
+
+model ActivationCode {
+  id              String               @id @default(cuid())
+  code            String               @unique
+  accessLinkId    String               @map("access_link_id")
+  deliveryOrderId String?              @map("delivery_order_id")
+  maxUsageCount   Int                  @default(1) @map("max_usage_count")
+  usedCount       Int                  @default(0) @map("used_count")
+  expiredAt       DateTime             @map("expired_at")
+  status          ActivationCodeStatus @default(active)
+  allowedServices Json                 @map("allowed_services")
+  maxPhoneCount   Int                  @default(1) @map("max_phone_count")
+  maxSmsCount     Int                  @default(1) @map("max_sms_count")
+  createdAt       DateTime             @default(now()) @map("created_at")
+  updatedAt       DateTime             @updatedAt @map("updated_at")
+  accessLink      AccessLink           @relation(fields: [accessLinkId], references: [id])
+  deliveryOrder   DeliveryOrder?       @relation(fields: [deliveryOrderId], references: [id])
+  phoneOrders     PhoneOrder[]
+  smsMessages     SmsMessage[]
+  securityLogs    SecurityLog[]
+
+  @@index([accessLinkId])
+  @@index([deliveryOrderId])
+  @@index([status, expiredAt])
+  @@map("activation_codes")
+}
+
+model DeliveryOrder {
+  id              String           @id @default(cuid())
+  externalOrderNo String           @unique @map("external_order_no")
+  quantity        Int
+  serviceName     String           @map("service_name")
+  buyerId         String?          @map("buyer_id")
+  buyerRemark     String?          @map("buyer_remark") @db.Text
+  status          String           @default("delivered")
+  requestData     Json?            @map("request_data")
+  responseData    Json?            @map("response_data")
+  createdAt       DateTime         @default(now()) @map("created_at")
+  updatedAt       DateTime         @updatedAt @map("updated_at")
+  activationCodes ActivationCode[]
+
+  @@index([status, createdAt])
+  @@map("delivery_orders")
+}
+
+model PhoneOrder {
+  id               String           @id @default(cuid())
+  activationCodeId String           @map("activation_code_id")
+  providerOrderId  String           @unique @map("provider_order_id")
+  phoneNumber      String           @map("phone_number")
+  serviceName      String           @map("service_name")
+  status           PhoneOrderStatus @default(waiting_sms)
+  smsContent       String?          @map("sms_content") @db.Text
+  verificationCode String?          @map("verification_code")
+  providerMode     SmsProviderMode  @default(polling) @map("provider_mode")
+  lastPolledAt     DateTime?        @map("last_polled_at")
+  expiredAt        DateTime         @map("expired_at")
+  createdAt        DateTime         @default(now()) @map("created_at")
+  updatedAt        DateTime         @updatedAt @map("updated_at")
+  activationCode   ActivationCode   @relation(fields: [activationCodeId], references: [id])
+  smsMessages      SmsMessage[]
+
+  @@index([activationCodeId, status])
+  @@index([status, expiredAt])
+  @@map("phone_orders")
+}
+
+model SmsMessage {
+  id                String         @id @default(cuid())
+  activationCodeId  String         @map("activation_code_id")
+  phoneOrderId      String         @map("phone_order_id")
+  providerMessageId String?        @unique @map("provider_message_id")
+  content           String         @db.Text
+  verificationCode  String?        @map("verification_code")
+  receivedAt        DateTime       @default(now()) @map("received_at")
+  createdAt         DateTime       @default(now()) @map("created_at")
+  activationCode    ActivationCode @relation(fields: [activationCodeId], references: [id])
+  phoneOrder        PhoneOrder     @relation(fields: [phoneOrderId], references: [id])
+
+  @@index([activationCodeId, receivedAt])
+  @@index([phoneOrderId])
+  @@map("sms_messages")
+}
+
+model ProviderRequestLog {
+  id           String    @id @default(cuid())
+  provider     String
+  endpoint     String
+  requestData  Json?     @map("request_data")
+  responseData Json?     @map("response_data")
+  status       LogStatus
+  latencyMs    Int?      @map("latency_ms")
+  createdAt    DateTime  @default(now()) @map("created_at")
+
+  @@index([provider, createdAt])
+  @@index([status, createdAt])
+  @@map("provider_request_logs")
+}
+
+model SecurityLog {
+  id               String          @id @default(cuid())
+  type             String
+  activationCodeId String?         @map("activation_code_id")
+  ip               String?
+  userAgent        String?         @map("user_agent")
+  requestData      Json?           @map("request_data")
+  responseData     Json?           @map("response_data")
+  status           LogStatus
+  createdAt        DateTime        @default(now()) @map("created_at")
+  activationCode   ActivationCode? @relation(fields: [activationCodeId], references: [id])
+
+  @@index([type, createdAt])
+  @@index([activationCodeId, createdAt])
+  @@map("security_logs")
+}
+
+model AdminOperationLog {
+  id           String     @id @default(cuid())
+  adminUserId  String?    @map("admin_user_id")
+  type         String
+  ip           String?
+  userAgent    String?    @map("user_agent")
+  requestData  Json?      @map("request_data")
+  responseData Json?      @map("response_data")
+  status       LogStatus
+  createdAt    DateTime   @default(now()) @map("created_at")
+  adminUser    AdminUser? @relation(fields: [adminUserId], references: [id])
+
+  @@index([adminUserId, createdAt])
+  @@index([type, createdAt])
+  @@map("admin_operation_logs")
+}
